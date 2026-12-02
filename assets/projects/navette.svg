@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Navette Pro: university shuttle tracking">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1722"/><stop offset="1" stop-color="#14121a"/></linearGradient><radialGradient id="g"><stop offset="0" stop-color="#E4D3C1" stop-opacity="0.18"/><stop offset="1" stop-color="#E4D3C1" stop-opacity="0"/></radialGradient></defs>
+<style>
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.serif{font-family:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-16px,12px)}}
+@keyframes driftb{0%,100%{transform:translate(0,0)}50%{transform:translate(14px,-10px)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-48}}
+.rise{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) backwards}
+.dA{animation:drift 17s ease-in-out infinite}
+.dB{animation:driftb 23s ease-in-out infinite}
+.dC{animation:drift 29s ease-in-out infinite reverse}
+.blink{animation:blink 2.4s ease-in-out infinite}
+.fb{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+@keyframes tdots{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes off{0%,10%{transform:translate(70px,0);opacity:0}25%{opacity:1}55%{transform:translate(-4px,70px);opacity:1}70%{transform:translate(8px,80px);opacity:.9}85%,100%{transform:translate(70px,150px);opacity:0}}
+@keyframes hpa{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.2);opacity:.1}}
+@keyframes shed{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(3.4);opacity:0}}
+@keyframes grow{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.82)}}
+@keyframes alertp{0%,100%{transform:translate(272px,150px) scale(1)}50%{transform:translate(272px,144px) scale(1.15)}}
+@keyframes spark{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.td{animation:tdots 1.6s ease-in-out infinite}
+.offtopic{animation:off 7s ease-in-out infinite}
+.spinslow{animation:spin 30s linear infinite}
+.hpa{animation:hpa 5s ease-in-out infinite}
+.shed{animation:shed 4s ease-in-out infinite}
+.sway{transform-origin:bottom center;animation:sway 3.8s ease-in-out infinite}
+.ping{animation:ping 3s ease-out infinite}
+.grow{transform-origin:bottom center;animation:grow 4.5s ease-in-out infinite}
+.alert{animation:alertp 2.2s ease-in-out infinite}
+.spark{stroke-dasharray:1;animation:spark 3s cubic-bezier(.5,0,.2,1) infinite alternate}
+.flowa{animation:flow 2s linear infinite}
+</style>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/><circle cx="260" cy="180" r="300" fill="url(#g)"/><rect x=".5" y=".5" width="1199" height="359" rx="27.5" fill="none" stroke="#B9A7DA" stroke-opacity=".18"/><g transform="translate(40 40)"><path d="M30,236 C110,60 190,270 270,150 S400,60 420,100" fill="none" stroke="#E4D3C1" stroke-opacity=".35" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/><circle cx="30" cy="236" r="9" fill="#221e2d" stroke="#E4D3C1" stroke-width="2"/><circle cx="30" cy="236" r="9" fill="none" stroke="#E4D3C1" class="ping fb" style="animation-delay:0.0s"/><circle cx="150" cy="160" r="9" fill="#221e2d" stroke="#E4D3C1" stroke-width="2"/><circle cx="150" cy="160" r="9" fill="none" stroke="#E4D3C1" class="ping fb" style="animation-delay:0.9s"/><circle cx="270" cy="150" r="9" fill="#221e2d" stroke="#E4D3C1" stroke-width="2"/><circle cx="270" cy="150" r="9" fill="none" stroke="#E4D3C1" class="ping fb" style="animation-delay:1.8s"/><circle cx="420" cy="100" r="9" fill="#221e2d" stroke="#E4D3C1" stroke-width="2"/><circle cx="420" cy="100" r="9" fill="none" stroke="#E4D3C1" class="ping fb" style="animation-delay:2.7s"/><g><rect x="-17" y="-11" width="34" height="22" rx="6" fill="#D9A3B2"/><rect x="-11" y="-6" width="9" height="7" rx="2" fill="#1a1722"/><rect x="2" y="-6" width="9" height="7" rx="2" fill="#1a1722"/><animateMotion dur="9s" repeatCount="indefinite" path="M30,236 C110,60 190,270 270,150 S400,60 420,100"/></g></g><text x="600" y="82" class="mono rise" font-size="21" letter-spacing="2" fill="#E4D3C1">06 — UNIVERSITY MOBILITY</text><text x="600" y="160" class="serif rise" style="animation-delay:.15s" font-size="56" fill="#F3EEE7">Navette Pro</text><text x="600" y="218" class="sans rise" style="animation-delay:.3s" font-size="29" fill="#F3EEE7" opacity=".82">University shuttles with live GPS,</text><text x="600" y="256" class="sans rise" style="animation-delay:.35s" font-size="29" fill="#F3EEE7" opacity=".82">ETAs and three roles in one app.</text><text x="600" y="316" class="mono rise" style="animation-delay:.5s" font-size="20" fill="#E4D3C1" opacity=".9">Java · Spring Boot · MySQL · JavaScript</text>
+</svg>

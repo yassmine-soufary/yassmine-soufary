@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 124" width="1200" height="124" role="img" aria-label="01 Who I Am">
+<defs></defs>
+<style>
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.serif{font-family:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-16px,12px)}}
+@keyframes driftb{0%,100%{transform:translate(0,0)}50%{transform:translate(14px,-10px)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flow{to{stroke-dashoffset:-48}}
+.rise{animation:rise 1.1s cubic-bezier(.2,.7,.2,1) backwards}
+.dA{animation:drift 17s ease-in-out infinite}
+.dB{animation:driftb 23s ease-in-out infinite}
+.dC{animation:drift 29s ease-in-out infinite reverse}
+.blink{animation:blink 2.4s ease-in-out infinite}
+.fb{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.num{paint-order:stroke}
+@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.tr{stroke-dasharray:1;animation:trace 2.4s cubic-bezier(.5,0,.2,1) backwards}
+</style>
+
+<text x="0" y="104" class="serif num" font-size="118" font-style="italic" fill="none" stroke="#8F7BB8" stroke-width="1.6">01</text>
+<text x="200" y="66" class="sans rise" font-size="38" font-weight="600" letter-spacing="9" fill="#14121a">WHO I AM</text>
+<text x="200" y="104" class="mono rise" style="animation-delay:.2s" font-size="22" fill="#6f6a7a">a short introduction</text>
+<path id="p" d="M760,60 L1190,60" pathLength="1" class="tr" fill="none" stroke="#6f6a7a" stroke-opacity=".55" stroke-width="1.4"/>
+<line x1="1190" y1="48" x2="1190" y2="72" stroke="#B87689" stroke-width="2"/>
+<circle r="5" fill="#B87689"><animateMotion dur="5s" repeatCount="indefinite" path="M760,60 L1190,60" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"/></circle>
+</svg>
