@@ -18,7 +18,7 @@
 <rect width="1200" height="400" rx="28" fill="url(#bg)"/>
 <rect x=".5" y=".5" width="1199" height="399" rx="27.5" fill="none" stroke="#B9A7DA" stroke-opacity=".18"/>
 <text x="60" y="84" class="serif" font-size="46" font-style="italic" fill="#F3EEE7">Signal</text>
-<text x="60" y="118" class="mono" font-size="22" fill="#A8A7B2">public contributions · Dec 2025 – Dec 2026</text>
+<text x="60" y="118" class="mono" font-size="22" fill="#A8A7B2">public contributions · Dec 2025 – Jan 2027</text>
 <text x="1140" y="84" class="mono" font-size="40" fill="#D9A3B2" text-anchor="end">35</text>
 <text x="1140" y="116" class="mono" font-size="20" fill="#A8A7B2" text-anchor="end">on 14 days</text>
 <line x1="70" y1="262" x2="1130" y2="262" stroke="#A8A7B2" stroke-opacity=".25" stroke-dasharray="2 8"/>
